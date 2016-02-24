@@ -4,8 +4,8 @@ No servidor da NorthBrasil devem ser criados serviços para iteração com o apl
 
 * Versão 1.0
 
- ** Carregamento das etapas do ano
-** Carregamento da classificação do ano
++ Carregamento das etapas do ano
++  Carregamento da classificação do ano
 ** Carregamento do bota de ouro do ano
 ** Carregamento dos detalhes de uma etapa
 ** Carregamento do destaque da página inicial
