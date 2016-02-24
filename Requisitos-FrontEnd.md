@@ -24,7 +24,8 @@ Para a próxima etapa apenas, pode-se realizar a inscrição para a etapa.
 
 ### Classificação CopaNorth
 * Versão 1.0:
-	A classificação geral da CopaNorth é visualizada com a seleção da sua categoria.
+
+A classificação geral da CopaNorth é visualizada com a seleção da sua categoria.
 * Versão 1.1:
 
 Pode-se selecionar a classificação por turnos.
